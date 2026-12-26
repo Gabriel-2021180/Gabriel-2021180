@@ -9,6 +9,15 @@ I build APIs, web apps and automations, and I run what I build in production.
 - 🤖 I work with Claude Code every day and review everything it writes before it ships.
 - 🌎 I speak Spanish (native) and English (B2). My time zone is GMT-4.
 
+## What I build
+
+- ⚙️ **APIs and integrations:** REST APIs, payments, electronic invoicing, Firebase and third-party services.
+- 🖥️ **Web apps:** dashboards, admin panels and sites that work well on a phone.
+- 🔁 **Automation:** scripts and services that replace manual work, with PDF and Excel reports.
+- 🚀 **CI/CD pipelines:** checks, builds, approvals and rollbacks with GitHub Actions and Azure DevOps.
+- ⚡ **Real-time features:** live orders and notifications with Socket.IO.
+- 🔐 **Security:** sign-in, roles and permissions, and protection against common attacks.
+
 ## Projects
 
 Open a section below to see what is inside each one. The FilmStack card links to its code.
@@ -50,20 +59,24 @@ I hold a postgraduate diploma in Ethical Hacking and Cybersecurity. In practice 
 
 ## Tech I use
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-A91D22?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+<p align="center">
+  <img src="./tech.svg" alt="Moving list of the technologies I use, written out below" width="100%">
+</p>
+
+<details>
+<summary><b>See the full list</b></summary>
+<br>
+
+| Area | Tools |
+| --- | --- |
+| Backend | C#, .NET, ASP.NET Core, Node.js, NestJS, Express, Python, FastAPI, SQLAlchemy, Pydantic, Socket.IO, Swagger |
+| Frontend | TypeScript, JavaScript, React, Next.js, Tailwind CSS, TanStack Query, Radix UI, Recharts, i18next, Vite, AngularJS |
+| Data and cloud | PostgreSQL, SQL Server, Oracle, PL/SQL, MongoDB, Firebase, Google Cloud Storage, Cloudflare Workers, Vercel, Render |
+| Delivery | Docker, Docker Compose, GitHub Actions, Azure DevOps, Nginx, Git, Alembic, Pytest |
+| Security | JWT, role-based access, Argon2id, rate limiting, OWASP Top 10 |
+| AI | Claude Code, AI agent skills, NLP and recurrent neural networks (thesis) |
+
+</details>
 
 ## Contact
 
