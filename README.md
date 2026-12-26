@@ -11,10 +11,10 @@ I build APIs, web apps and automations, and I run what I build in production.
 
 ## Projects
 
-Click a card to open the code.
+Open a section below to see what is inside each one. The FilmStack card links to its code.
 
 <p align="center">
-  <a href="https://github.com/Gabriel-2021180/restaurantfront"><img src="./restoadmin.svg" alt="RestoAdmin: live orders, cashier, inventory and reports" width="49%"></a>
+  <img src="./restoadmin.svg" alt="RestoAdmin: live orders, cashier, inventory and reports" width="49%">
   <a href="https://github.com/Gabriel-2021180/user-movie-auth"><img src="./filmstack.svg" alt="FilmStack: accounts, lists, reviews and recommendations" width="49%"></a>
 </p>
 
@@ -24,7 +24,7 @@ Click a card to open the code.
 
 - Kitchen, tables, cashier, inventory, reservations, staff and reports in one web app, with a role for each member of staff.
 - Orders reach the kitchen live through Socket.IO.
-- React, TypeScript, TanStack Query and Tailwind on the web. NestJS and PostgreSQL behind it (the API is private).
+- React, TypeScript, TanStack Query and Tailwind on the web. NestJS and PostgreSQL behind it (the code is private).
 - GitHub Actions checks types, lint and tests, and every deployment needs an approval.
 
 </details>
