@@ -4,19 +4,30 @@
 
 I build APIs, web apps and automations, and I run what I build in production.
 
-- 🏦 By day I build transactional applications at a bank in Bolivia with C#, ASP.NET Core and SQL Server.
-- 🍽️ I designed and run **RestoAdmin**, a restaurant platform in daily use.
-- 🤖 I work with Claude Code every day and review everything it writes before it ships.
-- 🌎 I speak Spanish (native) and English (B2). My time zone is GMT-4.
+<img src="./icons/bank.svg" width="28" align="center" alt=""> &nbsp;By day I build transactional applications at a bank in Bolivia with C#, ASP.NET Core and SQL Server.
+
+<img src="./icons/restaurant.svg" width="28" align="center" alt=""> &nbsp;I designed and run **RestoAdmin**, a restaurant platform in daily use.
+
+<img src="./icons/terminal.svg" width="28" align="center" alt=""> &nbsp;I work with Claude Code every day and review everything it writes before it ships.
+
+<img src="./icons/languages.svg" width="28" align="center" alt=""> &nbsp;I speak Spanish (native) and English (B2). My time zone is GMT-4.
 
 ## What I build
 
-- ⚙️ **APIs and integrations:** REST APIs, payments, electronic invoicing, Firebase and third-party services.
-- 🖥️ **Web apps:** dashboards, admin panels and sites that work well on a phone.
-- 🔁 **Automation:** scripts and services that replace manual work, with PDF and Excel reports.
-- 🚀 **CI/CD pipelines:** checks, builds, approvals and rollbacks with GitHub Actions and Azure DevOps.
-- ⚡ **Real-time features:** live orders and notifications with Socket.IO.
-- 🔐 **Security:** sign-in, roles and permissions, and protection against common attacks.
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="./icons/api.svg" width="40" alt=""><br><b>APIs and integrations</b><br>REST APIs, payments, electronic invoicing, Firebase and third-party services.</td>
+    <td width="50%" valign="top"><img src="./icons/web.svg" width="40" alt=""><br><b>Web apps</b><br>Dashboards, admin panels and sites that work well on a phone.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="./icons/automation.svg" width="40" alt=""><br><b>Automation</b><br>Scripts and services that replace manual work, with PDF and Excel reports.</td>
+    <td width="50%" valign="top"><img src="./icons/cicd.svg" width="40" alt=""><br><b>CI/CD pipelines</b><br>Checks, builds, approvals and rollbacks with GitHub Actions and Azure DevOps.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="./icons/realtime.svg" width="40" alt=""><br><b>Real-time features</b><br>Live orders and notifications with Socket.IO.</td>
+    <td width="50%" valign="top"><img src="./icons/security.svg" width="40" alt=""><br><b>Security</b><br>Sign-in, roles and permissions, and protection against common attacks.</td>
+  </tr>
+</table>
 
 ## Projects
 
